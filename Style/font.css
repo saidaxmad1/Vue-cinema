@@ -1,0 +1,36 @@
+@font-face {
+    font-family: "Comfortaa-bold";
+    src: url(../fonts/Comfortaa-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Comfortaa-regular";
+    src: url(../fonts/Comfortaa-Regular.ttf);
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "montserrat-bold";
+    src: url(../fonts/Montserrat-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "montserrat-regular";
+    src: url(../fonts/Montserrat-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Roboto-medium";
+    src: url(../fonts/Roboto-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Roboto-regular";
+    src: url(../fonts/Roboto-Regular.ttf);
+    font-weight: 400;
+}
